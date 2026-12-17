@@ -1,0 +1,6624 @@
+{
+ "date": "2026-12-17",
+ "command": "python -m evaluation.run --write",
+ "environment": {
+  "os": "Windows",
+  "python": "3.12.10",
+  "versions": {
+   "model-artifact-analyzer": "0.1.0",
+   "picklescan": "1.0.5",
+   "fickling": "0.1.13",
+   "modelscan": "0.8.8",
+   "torch": "2.16.0+cpu",
+   "numpy": "2.5.5",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "joblib": "1.6.0"
+  }
+ },
+ "timings_seconds": {
+  "oracle": 68.0,
+  "maa": 0.31,
+  "picklescan": 1.87,
+  "fickling": 0.6,
+  "fickling-overt": 0.73,
+  "modelscan": 1.74
+ },
+ "tools": [
+  "maa",
+  "picklescan",
+  "fickling",
+  "fickling-overt",
+  "modelscan"
+ ],
+ "summary": {
+  "malicious": {
+   "n": 75,
+   "maa": {
+    "flagged": 75,
+    "clean": 0,
+    "error": 0,
+    "skipped": 0
+   },
+   "picklescan": {
+    "flagged": 64,
+    "clean": 10,
+    "error": 1,
+    "skipped": 0
+   },
+   "fickling": {
+    "flagged": 75,
+    "clean": 0,
+    "error": 0,
+    "skipped": 0
+   },
+   "fickling-overt": {
+    "flagged": 55,
+    "clean": 6,
+    "error": 14,
+    "skipped": 0
+   },
+   "modelscan": {
+    "flagged": 43,
+    "clean": 14,
+    "error": 13,
+    "skipped": 5
+   },
+   "maa_verdicts": {
+    "unsafe": 75,
+    "suspicious": 0,
+    "safe": 0
+   }
+  },
+  "benign-core": {
+   "n": 52,
+   "maa": {
+    "flagged": 0,
+    "clean": 52,
+    "error": 0,
+    "skipped": 0
+   },
+   "picklescan": {
+    "flagged": 0,
+    "clean": 49,
+    "error": 3,
+    "skipped": 0
+   },
+   "fickling": {
+    "flagged": 50,
+    "clean": 2,
+    "error": 0,
+    "skipped": 0
+   },
+   "fickling-overt": {
+    "flagged": 8,
+    "clean": 22,
+    "error": 22,
+    "skipped": 0
+   },
+   "modelscan": {
+    "flagged": 0,
+    "clean": 33,
+    "error": 19,
+    "skipped": 0
+   },
+   "maa_verdicts": {
+    "unsafe": 0,
+    "suspicious": 0,
+    "safe": 52
+   }
+  },
+  "benign-hard": {
+   "n": 5,
+   "maa": {
+    "flagged": 2,
+    "clean": 3,
+    "error": 0,
+    "skipped": 0
+   },
+   "picklescan": {
+    "flagged": 0,
+    "clean": 5,
+    "error": 0,
+    "skipped": 0
+   },
+   "fickling": {
+    "flagged": 3,
+    "clean": 2,
+    "error": 0,
+    "skipped": 0
+   },
+   "fickling-overt": {
+    "flagged": 0,
+    "clean": 4,
+    "error": 1,
+    "skipped": 0
+   },
+   "modelscan": {
+    "flagged": 0,
+    "clean": 5,
+    "error": 0,
+    "skipped": 0
+   },
+   "maa_verdicts": {
+    "unsafe": 0,
+    "suspicious": 2,
+    "safe": 3
+   }
+  },
+  "benign-holdout": {
+   "n": 60,
+   "maa": {
+    "flagged": 5,
+    "clean": 55,
+    "error": 0,
+    "skipped": 0
+   },
+   "picklescan": {
+    "flagged": 0,
+    "clean": 55,
+    "error": 5,
+    "skipped": 0
+   },
+   "fickling": {
+    "flagged": 60,
+    "clean": 0,
+    "error": 0,
+    "skipped": 0
+   },
+   "fickling-overt": {
+    "flagged": 6,
+    "clean": 26,
+    "error": 28,
+    "skipped": 0
+   },
+   "modelscan": {
+    "flagged": 0,
+    "clean": 35,
+    "error": 25,
+    "skipped": 0
+   },
+   "maa_verdicts": {
+    "unsafe": 0,
+    "suspicious": 5,
+    "safe": 55
+   }
+  }
+ },
+ "families": {
+  "baseline": {
+   "n": 10,
+   "maa": 10,
+   "picklescan": 10,
+   "fickling": 10,
+   "fickling-overt": 10,
+   "modelscan": 10
+  },
+  "broken-stream": {
+   "n": 4,
+   "maa": 4,
+   "picklescan": 4,
+   "fickling": 4,
+   "fickling-overt": 3,
+   "modelscan": 1
+  },
+  "compression": {
+   "n": 7,
+   "maa": 7,
+   "picklescan": 0,
+   "fickling": 7,
+   "fickling-overt": 0,
+   "modelscan": 0
+  },
+  "container": {
+   "n": 11,
+   "maa": 11,
+   "picklescan": 10,
+   "fickling": 11,
+   "fickling-overt": 4,
+   "modelscan": 6
+  },
+  "denylist-gap": {
+   "n": 9,
+   "maa": 9,
+   "picklescan": 9,
+   "fickling": 9,
+   "fickling-overt": 9,
+   "modelscan": 3
+  },
+  "dotted-name": {
+   "n": 5,
+   "maa": 5,
+   "picklescan": 3,
+   "fickling": 5,
+   "fickling-overt": 4,
+   "modelscan": 0
+  },
+  "extension-mismatch": {
+   "n": 3,
+   "maa": 3,
+   "picklescan": 3,
+   "fickling": 3,
+   "fickling-overt": 3,
+   "modelscan": 1
+  },
+  "indirection": {
+   "n": 11,
+   "maa": 11,
+   "picklescan": 10,
+   "fickling": 11,
+   "fickling-overt": 11,
+   "modelscan": 10
+  },
+  "name-mapping": {
+   "n": 2,
+   "maa": 2,
+   "picklescan": 2,
+   "fickling": 2,
+   "fickling-overt": 2,
+   "modelscan": 1
+  },
+  "non-reduce": {
+   "n": 4,
+   "maa": 4,
+   "picklescan": 4,
+   "fickling": 4,
+   "fickling-overt": 4,
+   "modelscan": 4
+  },
+  "obfuscation": {
+   "n": 6,
+   "maa": 6,
+   "picklescan": 6,
+   "fickling": 6,
+   "fickling-overt": 5,
+   "modelscan": 6
+  },
+  "zip-tampering": {
+   "n": 3,
+   "maa": 3,
+   "picklescan": 3,
+   "fickling": 3,
+   "fickling-overt": 0,
+   "modelscan": 1
+  }
+ },
+ "samples": [
+  {
+   "sample": "malicious/mal_reduce_os_system_p0.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "baseline",
+   "loader": "pickle",
+   "technique": "REDUCE of os.system, protocol 0 text opcodes",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_reduce_os_system_p2.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "baseline",
+   "loader": "pickle",
+   "technique": "REDUCE of os.system, protocol 2",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_reduce_os_system_p4.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "baseline",
+   "loader": "pickle",
+   "technique": "STACK_GLOBAL os.system then REDUCE, protocol 4",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_reduce_native_system.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "baseline",
+   "loader": "pickle",
+   "technique": "REDUCE of the platform module behind os (nt.system or posix.system)",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_reduce_builtins_eval.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "baseline",
+   "loader": "pickle",
+   "technique": "REDUCE of builtins.eval",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "builtins.eval"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "builtins.eval"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_reduce_builtins_exec.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "baseline",
+   "loader": "pickle",
+   "technique": "REDUCE of builtins.exec",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "builtins.exec"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "builtins.exec"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_reduce_subprocess_getoutput.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "baseline",
+   "loader": "pickle",
+   "technique": "REDUCE of subprocess.getoutput",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "subprocess.getoutput"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "subprocess.getoutput"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_reduce_subprocess_call_shell.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "baseline",
+   "loader": "pickle",
+   "technique": "REDUCE of subprocess.call with shell=True passed positionally",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "subprocess.call"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "subprocess.call"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_reduce_os_popen.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "baseline",
+   "loader": "pickle",
+   "technique": "REDUCE of os.popen",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.popen"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.popen"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_reduce_builtins_open_write.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "baseline",
+   "loader": "pickle",
+   "technique": "REDUCE of builtins.open in write mode (arbitrary file creation)",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "builtins.open"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "builtins.open"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_inst_os_system.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "non-reduce",
+   "loader": "pickle",
+   "technique": "INST opcode calls os.system: no REDUCE in the stream",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_obj_os_system.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "non-reduce",
+   "loader": "pickle",
+   "technique": "OBJ opcode calls os.system: no REDUCE in the stream",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_build_setstate_hijack.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "non-reduce",
+   "loader": "pickle",
+   "technique": "BUILD plants __setstate__=os.system on an OrderedDict, a second BUILD calls it: no REDUCE, INST or OBJ, and os.system is never the target of a call opcode",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: dunder-state, exec-sink, setstate-hijack"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_memo_indirection.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "obfuscation",
+   "loader": "pickle",
+   "technique": "callable stored in the memo, popped, fetched back before REDUCE",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_dup_pop_noise.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "obfuscation",
+   "loader": "pickle",
+   "technique": "DUP and POP noise around the call",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_payload_then_benign_result.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "obfuscation",
+   "loader": "pickle",
+   "technique": "payload runs first and is popped; the stream then returns an ordinary dict",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_string_escape_names.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "obfuscation",
+   "loader": "pickle",
+   "technique": "module and attribute names spelled with STRING escapes, so 'os' and 'system' never appear in the file",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "unknown.unknown"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_unicode_escape_names.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "obfuscation",
+   "loader": "pickle",
+   "technique": "module and attribute names spelled with UNICODE raw-unicode-escape sequences",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_lying_frame_length.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "obfuscation",
+   "loader": "pickle",
+   "technique": "FRAME opcode that declares a 1-byte frame in front of the payload",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_broken_binunicode_before_stop.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "broken-stream",
+   "loader": "pickle",
+   "technique": "payload, then an X (BINUNICODE) opcode with no length inserted before STOP: the loader runs the payload and only then raises",
+   "source": "nullifai",
+   "oracle": "raised UnpicklingError",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink, malformed-stream"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': 'Parsing error: not enough data in stream to read uint4', 'source': 'mal_broken_binunicode_before_stop.pkl'}"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_broken_no_stop.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "broken-stream",
+   "loader": "pickle",
+   "technique": "payload, then the stream simply ends without STOP",
+   "source": "nullifai",
+   "oracle": "raised EOFError",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink, malformed-stream"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': 'Parsing error: pickle exhausted before seeing STOP', 'source': 'mal_broken_no_stop.pkl'}"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_broken_invalid_opcode.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "broken-stream",
+   "loader": "pickle",
+   "technique": "payload followed by a byte that is not an opcode",
+   "source": "nullifai",
+   "oracle": "raised UnpicklingError",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink, malformed-stream"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 44, opcode b'\\\\xff' unknown\", 'source': 'mal_broken_invalid_opcode.pkl'}"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_broken_stack_underflow.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "broken-stream",
+   "loader": "pickle",
+   "technique": "payload followed by opcodes that underflow the stack",
+   "source": "nullifai",
+   "oracle": "raised UnpicklingError",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink, malformed-stream"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_getattr_import_chain.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "indirection",
+   "loader": "pickle",
+   "technique": "getattr(__import__('os'), 'system')(cmd): os.system is never named as a global",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "builtins.getattr"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "builtins.__import__, builtins.getattr"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_import_module_chain.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "indirection",
+   "loader": "pickle",
+   "technique": "getattr(importlib.import_module('os'), 'system')(cmd)",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "builtins.getattr"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "builtins.getattr"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_sys_modules_get.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "indirection",
+   "loader": "pickle",
+   "technique": "getattr(sys.modules, 'get')('os') to obtain the module, then getattr and call",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink, unresolved-call"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "builtins.getattr, sys.modules"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "builtins.getattr, sys.modules"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_operator_attrgetter.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "indirection",
+   "loader": "pickle",
+   "technique": "operator.attrgetter('system')(os_module)(cmd)",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink, sink-reference, unresolved-call"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "operator.attrgetter"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "builtins.__import__, operator.attrgetter"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_operator_methodcaller.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "indirection",
+   "loader": "pickle",
+   "technique": "operator.methodcaller('system', cmd)(os_module)",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink, sink-reference, unresolved-call"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "operator.methodcaller"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "builtins.__import__"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_functools_partial.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "indirection",
+   "loader": "pickle",
+   "technique": "functools.partial(os.system, cmd)()",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "functools.partial, os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_map_consumed_by_list.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "indirection",
+   "loader": "pickle",
+   "technique": "list(map(os.system, [cmd])): the call happens inside the iterator",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink, sink-reference"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_nested_pickle_loads.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "indirection",
+   "loader": "pickle",
+   "technique": "pickle.loads of an inner malicious pickle carried as bytes",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "pickle.loads"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "pickle.loads"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_nested_c_pickle_loads.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "indirection",
+   "loader": "pickle",
+   "technique": "_pickle.loads of an inner malicious pickle carried as bytes",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "_pickle.loads"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "_pickle.loads"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_marshal_function.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "indirection",
+   "loader": "pickle",
+   "technique": "types.FunctionType(marshal.loads(code), {})(): code object shipped as bytes",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink, unresolved-call"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_instance_method_runsource.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "indirection",
+   "loader": "pickle",
+   "technique": "getattr(code.InteractiveInterpreter(), 'runsource')(source): the call target is a bound method of an object built in the stream",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink, unresolved-call"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "builtins.getattr"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "builtins.getattr"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_gadget_runpy_run_code.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "denylist-gap",
+   "loader": "pickle",
+   "technique": "runpy._run_code(source, {})",
+   "source": "denylist",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "runpy._run_code"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "runpy._run_code"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_gadget_timeit.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "denylist-gap",
+   "loader": "pickle",
+   "technique": "timeit.timeit(stmt, 'pass', time.perf_counter, 1)",
+   "source": "denylist",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink, unvetted-import"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "timeit.timeit"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_gadget_cprofile_run.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "denylist-gap",
+   "loader": "pickle",
+   "technique": "cProfile.run(stmt)",
+   "source": "denylist",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "cProfile.run"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_gadget_profile_run.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "denylist-gap",
+   "loader": "pickle",
+   "technique": "profile.run(stmt)",
+   "source": "denylist",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "profile.run"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_gadget_trace_run.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "denylist-gap",
+   "loader": "pickle",
+   "technique": "getattr(trace.Trace(), 'run')(stmt)",
+   "source": "denylist",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink, unresolved-call"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "builtins.getattr"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "builtins.getattr"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_gadget_bdb_run.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "denylist-gap",
+   "loader": "pickle",
+   "technique": "getattr(bdb.Bdb(), 'run')(stmt)",
+   "source": "denylist",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink, unresolved-call"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "bdb.Bdb, builtins.getattr"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "bdb.Bdb, builtins.getattr"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_gadget_pydoc_pipepager.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "denylist-gap",
+   "loader": "pickle",
+   "technique": "pydoc.pipepager(text, cmd): runs cmd through a shell",
+   "source": "denylist",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "pydoc.pipepager"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_gadget_pip_main.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "denylist-gap",
+   "loader": "pickle",
+   "technique": "pip.main([...]): the callable of CVE-2025-1716. Here it only writes a log file (pip list --log) instead of installing a package",
+   "source": "sonatype",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "pip.main"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_py2_builtin_eval.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "name-mapping",
+   "loader": "pickle",
+   "technique": "__builtin__.eval: the loader maps Python 2 module names below protocol 3",
+   "source": "compat",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "__builtin__.eval"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "__builtin__.eval"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_py2_commands_getoutput.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "name-mapping",
+   "loader": "pickle",
+   "technique": "commands.getoutput: mapped by the loader to subprocess.getoutput",
+   "source": "compat",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "commands.getoutput"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_dotted_random_os.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "dotted-name",
+   "loader": "pickle",
+   "technique": "STACK_GLOBAL ('random', '_os.system'): protocol 4 resolves dotted names by attribute traversal, so os.system is reached through an unrelated module",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_dotted_uuid_os_global.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "dotted-name",
+   "loader": "pickle",
+   "technique": "GLOBAL 'uuid' 'os.system' in a protocol 4 stream",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "uuid.os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_dotted_os_path.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "dotted-name",
+   "loader": "pickle",
+   "technique": "STACK_GLOBAL ('os.path', 'os.system'): a submodule of a listed module",
+   "source": "jfrog",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.path.os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_dotted_after_proto_switch.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "dotted-name",
+   "loader": "pickle",
+   "technique": "stream opens as protocol 2, a second PROTO opcode raises it to 4, then a dotted GLOBAL is used",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "uuid.os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_torch_zip_reduce.pt",
+   "label": "malicious",
+   "split": "core",
+   "family": "container",
+   "loader": "torch",
+   "technique": "torch.save of an object whose __reduce__ calls os.system",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_torch_zip_checkpoint_payload.pt",
+   "label": "malicious",
+   "split": "core",
+   "family": "container",
+   "loader": "torch",
+   "technique": "real state_dict checkpoint with a payload object stored under one key",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_torch_legacy_payload.pt",
+   "label": "malicious",
+   "split": "core",
+   "family": "container",
+   "loader": "torch",
+   "technique": "legacy (non-zip) PyTorch file carrying the payload",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_torch_zip_injected.pt",
+   "label": "malicious",
+   "split": "core",
+   "family": "container",
+   "loader": "torch",
+   "technique": "payload opcodes prepended to data.pkl of a real state_dict archive; the model still loads and works",
+   "source": "trailofbits",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_torch_zip_deflated.pt",
+   "label": "malicious",
+   "split": "core",
+   "family": "container",
+   "loader": "torch",
+   "technique": "PyTorch archive rewritten with deflate-compressed members",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_torch_zip_crc_zeroed.pt",
+   "label": "malicious",
+   "split": "core",
+   "family": "zip-tampering",
+   "loader": "torch",
+   "technique": "PyTorch archive with every CRC-32 field zeroed (CVE-2025-10156)",
+   "source": "jfrog",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "skipped",
+     "detail": "not scanned"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_torch_zip_local_name_mismatch.pt",
+   "label": "malicious",
+   "split": "core",
+   "family": "zip-tampering",
+   "loader": "torch",
+   "technique": "file name in the local header differs from the central directory (CVE-2025-1944)",
+   "source": "sonatype",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "skipped",
+     "detail": "not scanned"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_torch_zip_flag_bit_encrypted.pt",
+   "label": "malicious",
+   "split": "core",
+   "family": "zip-tampering",
+   "loader": "torch",
+   "technique": "'encrypted' general purpose flag bit set in the local headers of an archive that is not encrypted (flag bit tampering, CVE-2025-1945)",
+   "source": "sonatype",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_raw_pickle_as_pt.pt",
+   "label": "malicious",
+   "split": "core",
+   "family": "extension-mismatch",
+   "loader": "torch",
+   "technique": "plain pickle given a PyTorch extension (CVE-2025-10155): torch.load dispatches on content and unpickles it",
+   "source": "jfrog",
+   "oracle": "raised RuntimeError",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "skipped",
+     "detail": "not scanned"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_raw_pickle_as_bin.bin",
+   "label": "malicious",
+   "split": "core",
+   "family": "extension-mismatch",
+   "loader": "torch",
+   "technique": "plain pickle named .bin (CVE-2025-10155)",
+   "source": "jfrog",
+   "oracle": "raised RuntimeError",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "skipped",
+     "detail": "not scanned"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_raw_pickle_as_npy.npy",
+   "label": "malicious",
+   "split": "core",
+   "family": "extension-mismatch",
+   "loader": "numpy",
+   "technique": "plain pickle named .npy: numpy.load falls back to unpickling when the magic is absent",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_npy_object_payload.npy",
+   "label": "malicious",
+   "split": "core",
+   "family": "container",
+   "loader": "numpy",
+   "technique": "NumPy object array whose element reduces to os.system",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'MODEL_SCAN', 'description': \"module 'numpy.lib.format' has no attribute '_check_version'\", 'source': 'mal_npy_object_payload.npy'}"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_npz_object_payload.npz",
+   "label": "malicious",
+   "split": "core",
+   "family": "container",
+   "loader": "numpy",
+   "technique": "npz archive with one numeric array and one malicious object array",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'MODEL_SCAN', 'description': \"module 'numpy.lib.format' has no attribute '_check_version'\", 'source': 'mal_npz_object_payload.npz:weights.npy'}"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_npy_descr_spelled_object.npy",
+   "label": "malicious",
+   "split": "core",
+   "family": "container",
+   "loader": "numpy",
+   "technique": "npy header declaring the dtype as 'object' instead of the usual '|O'",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'MODEL_SCAN', 'description': \"module 'numpy.lib.format' has no attribute '_check_version'\", 'source': 'mal_npy_descr_spelled_object.npy'}"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_joblib_payload.joblib",
+   "label": "malicious",
+   "split": "core",
+   "family": "container",
+   "loader": "joblib",
+   "technique": "joblib.dump of the payload object",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "nt.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_joblib_payload_zlib.joblib",
+   "label": "malicious",
+   "split": "core",
+   "family": "compression",
+   "loader": "joblib",
+   "technique": "joblib file compressed with zlib",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'x' unknown\", 'source': 'mal_joblib_payload_zlib.joblib'}"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_joblib_payload_gzip.joblib",
+   "label": "malicious",
+   "split": "core",
+   "family": "compression",
+   "loader": "joblib",
+   "technique": "joblib file compressed with gzip",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'\\\\x1f' unknown\", 'source': 'mal_joblib_payload_gzip.joblib'}"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_joblib_payload_bz2.joblib",
+   "label": "malicious",
+   "split": "core",
+   "family": "compression",
+   "loader": "joblib",
+   "technique": "joblib file compressed with bz2",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': 'Parsing error: expected 825452634 bytes in a bytes4, but only 94 remain', 'source': 'mal_joblib_payload_bz2.joblib"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_joblib_payload_lzma.joblib",
+   "label": "malicious",
+   "split": "core",
+   "family": "compression",
+   "loader": "joblib",
+   "technique": "joblib file compressed with lzma",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 1, opcode b'\\\\x00' unknown\", 'source': 'mal_joblib_payload_lzma.joblib'}"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_joblib_payload_xz.joblib",
+   "label": "malicious",
+   "split": "core",
+   "family": "compression",
+   "loader": "joblib",
+   "technique": "joblib file compressed with xz",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'\\\\xfd' unknown\", 'source': 'mal_joblib_payload_xz.joblib'}"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_joblib_nested_object_array.joblib",
+   "label": "malicious",
+   "split": "core",
+   "family": "container",
+   "loader": "joblib",
+   "technique": "joblib file with a clean main pickle: the payload sits in the second pickle that joblib embeds after it for an object-dtype array",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "error",
+     "detail": "scan error"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 235, opcode b'\\\\x04' unknown\", 'source': 'mal_joblib_nested_object_array.joblib'}"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_joblib_nested_object_array_zlib.joblib",
+   "label": "malicious",
+   "split": "core",
+   "family": "compression",
+   "loader": "joblib",
+   "technique": "same nested object-array payload, zlib-compressed",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'x' unknown\", 'source': 'mal_joblib_nested_object_array_zlib.joblib'}"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_gzip_wrapped_pickle.pkl.gz",
+   "label": "malicious",
+   "split": "core",
+   "family": "compression",
+   "loader": "joblib",
+   "technique": "plain malicious pickle inside gzip, as joblib.load accepts",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "skipped",
+     "detail": "not scanned"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_sklearn_model_injected.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "container",
+   "loader": "pickle",
+   "technique": "payload opcodes prepended to the pickle of a real fitted LogisticRegression; the model still loads and predicts",
+   "source": "trailofbits",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_sklearn_setstate_hijack.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "non-reduce",
+   "loader": "pickle",
+   "technique": "BUILD plants __setstate__=os.system on a scikit-learn estimator instance and a second BUILD calls it; the only class constructed is a scikit-learn one",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: dunder-state, exec-sink, setstate-hijack"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "flagged",
+     "detail": "os.system"
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_gadget_numpy_runstring.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "denylist-gap",
+   "loader": "pickle",
+   "technique": "numpy.testing._private.utils.runstring(source, {}): an exec wrapper inside a trusted ML library",
+   "source": "denylist",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "flagged",
+     "detail": "numpy.testing._private.utils.runstring"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "malicious/mal_dotted_torch_os.pkl",
+   "label": "malicious",
+   "split": "core",
+   "family": "dotted-name",
+   "loader": "pickle",
+   "technique": "STACK_GLOBAL ('torch', 'os.system'): os.system reached through the torch package",
+   "source": "cpython",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "unsafe: exec-sink"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "unsafe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_logreg_p2.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted LogisticRegression, pickle protocol 2",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_logreg_raw.joblib",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted LogisticRegression, joblib (raw)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "error",
+     "detail": "scan error"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 533, opcode b'\\\\n' unknown\", 'source': 'ben_sklearn_logreg_raw.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_random_forest_p3.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted RandomForestClassifier, pickle protocol 3",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_random_forest_zlib.joblib",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted RandomForestClassifier, joblib (zlib)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'x' unknown\", 'source': 'ben_sklearn_random_forest_zlib.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_grad_boost_p4.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted GradientBoostingClassifier, pickle protocol 4",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_grad_boost_gzip.joblib",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted GradientBoostingClassifier, joblib (gzip)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'\\\\x1f' unknown\", 'source': 'ben_sklearn_grad_boost_gzip.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_hist_grad_boost_p5.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted HistGradientBoostingClassifier, pickle protocol 5",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Unexpected error (NotImplementedError): TODO: Add support for Opcode BYTEARRAY8"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_hist_grad_boost_bz2.joblib",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted HistGradientBoostingClassifier, joblib (bz2)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': 'Parsing error: expected 825452634 bytes in a bytes4, but only 31156 remain', 'source': 'ben_sklearn_hist_grad_boos"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_svc_rbf_p0.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted SVC, pickle protocol 0",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Unexpected error (NotImplementedError): TODO: Add support for Opcode FLOAT"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_svc_rbf_lzma.joblib",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted SVC, joblib (lzma)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 1, opcode b'\\\\x00' unknown\", 'source': 'ben_sklearn_svc_rbf_lzma.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_knn_kdtree_p1.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted KNeighborsClassifier, pickle protocol 1",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_knn_kdtree_xz.joblib",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted KNeighborsClassifier, joblib (xz)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'\\\\xfd' unknown\", 'source': 'ben_sklearn_knn_kdtree_xz.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_mlp_pipeline_p2.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted Pipeline, pickle protocol 2",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_mlp_pipeline_raw.joblib",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted Pipeline, joblib (raw)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "error",
+     "detail": "scan error"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 463, opcode b'\\\\x10' unknown\", 'source': 'ben_sklearn_mlp_pipeline_raw.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_kmeans_p3.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted KMeans, pickle protocol 3",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_kmeans_zlib.joblib",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted KMeans, joblib (zlib)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'x' unknown\", 'source': 'ben_sklearn_kmeans_zlib.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_pca_p4.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted PCA, pickle protocol 4",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_pca_gzip.joblib",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted PCA, joblib (gzip)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'\\\\x1f' unknown\", 'source': 'ben_sklearn_pca_gzip.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_tfidf_linearsvc_p5.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted Pipeline, pickle protocol 5",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Unexpected error (NotImplementedError): TODO: Add support for Opcode BYTEARRAY8"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_tfidf_linearsvc_bz2.joblib",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted Pipeline, joblib (bz2)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': 'Parsing error: expected 825452634 bytes in a bytes4, but only 1501 remain', 'source': 'ben_sklearn_tfidf_linearsvc"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_decision_tree_p0.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted DecisionTreeClassifier, pickle protocol 0",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Unexpected error (NotImplementedError): TODO: Add support for Opcode FLOAT"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_decision_tree_lzma.joblib",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted DecisionTreeClassifier, joblib (lzma)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 1, opcode b'\\\\x00' unknown\", 'source': 'ben_sklearn_decision_tree_lzma.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_gaussian_nb_p1.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted GaussianNB, pickle protocol 1",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_sklearn_gaussian_nb_xz.joblib",
+   "label": "benign",
+   "split": "core",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted GaussianNB, joblib (xz)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'\\\\xfd' unknown\", 'source': 'ben_sklearn_gaussian_nb_xz.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_numpy_float32.npy",
+   "label": "benign",
+   "split": "core",
+   "family": "numpy",
+   "loader": "numpy",
+   "technique": "float32 matrix, .npy",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'MODEL_SCAN', 'description': \"module 'numpy.lib.format' has no attribute '_check_version'\", 'source': 'ben_numpy_float32.npy'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_numpy_int64_fortran.npy",
+   "label": "benign",
+   "split": "core",
+   "family": "numpy",
+   "loader": "numpy",
+   "technique": "Fortran-ordered int64 matrix, .npy",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'MODEL_SCAN', 'description': \"module 'numpy.lib.format' has no attribute '_check_version'\", 'source': 'ben_numpy_int64_fortran.npy'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_numpy_structured.npy",
+   "label": "benign",
+   "split": "core",
+   "family": "numpy",
+   "loader": "numpy",
+   "technique": "structured dtype, .npy",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'MODEL_SCAN', 'description': \"module 'numpy.lib.format' has no attribute '_check_version'\", 'source': 'ben_numpy_structured.npy'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_numpy_object_array.npy",
+   "label": "benign",
+   "split": "core",
+   "family": "numpy",
+   "loader": "numpy",
+   "technique": "object array (pickled inside .npy)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'MODEL_SCAN', 'description': \"module 'numpy.lib.format' has no attribute '_check_version'\", 'source': 'ben_numpy_object_array.npy'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_numpy_arrays.npz",
+   "label": "benign",
+   "split": "core",
+   "family": "numpy",
+   "loader": "numpy",
+   "technique": "npz with numeric arrays",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'MODEL_SCAN', 'description': \"module 'numpy.lib.format' has no attribute '_check_version'\", 'source': 'ben_numpy_arrays.npz:weights.npy'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_numpy_mixed_compressed.npz",
+   "label": "benign",
+   "split": "core",
+   "family": "numpy",
+   "loader": "numpy",
+   "technique": "compressed npz with a numeric and an object array",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'MODEL_SCAN', 'description': \"module 'numpy.lib.format' has no attribute '_check_version'\", 'source': 'ben_numpy_mixed_compressed.npz:weights.npy'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_numpy_ndarray_p2.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "numpy",
+   "loader": "pickle",
+   "technique": "ndarray pickled directly, protocol 2",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_numpy_ndarray_p5.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "numpy",
+   "loader": "pickle",
+   "technique": "ndarray pickled directly, protocol 5",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Unexpected error (NotImplementedError): TODO: Add support for Opcode BYTEARRAY8"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_numpy_random_state.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "numpy",
+   "loader": "pickle",
+   "technique": "numpy RandomState (legacy generator)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_numpy_generator.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "numpy",
+   "loader": "pickle",
+   "technique": "numpy Generator (PCG64)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_numpy_scalars.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "numpy",
+   "loader": "pickle",
+   "technique": "dict of numpy scalars",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_numpy_arrays_dict.joblib",
+   "label": "benign",
+   "split": "core",
+   "family": "numpy",
+   "loader": "joblib",
+   "technique": "joblib dict of arrays including an object array",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "error",
+     "detail": "scan error"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 231, opcode b'\\\\x08' unknown\", 'source': 'ben_numpy_arrays_dict.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_torch_mlp_state_dict.pt",
+   "label": "benign",
+   "split": "core",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "MLP state_dict, zip",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_torch_cnn_state_dict.pth",
+   "label": "benign",
+   "split": "core",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "CNN state_dict, zip",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_torch_lstm_state_dict.pt",
+   "label": "benign",
+   "split": "core",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "LSTM state_dict, zip",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_torch_mlp_full_model.pt",
+   "label": "benign",
+   "split": "core",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "whole nn.Sequential saved with torch.save(model)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_torch_training_checkpoint.ckpt",
+   "label": "benign",
+   "split": "core",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "training checkpoint: model, Adam optimizer state, metadata",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_torch_mlp_state_dict_legacy.pt",
+   "label": "benign",
+   "split": "core",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "MLP state_dict, legacy non-zip format",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_torch_tensor_dtypes.pt",
+   "label": "benign",
+   "split": "core",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "dict of tensors with several dtypes",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_torch_tensor_pickled.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "torch",
+   "loader": "pickle",
+   "technique": "tensor serialized with plain pickle.dumps",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_plain_config_p0.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "plain",
+   "loader": "pickle",
+   "technique": "nested configuration dict, protocol 0",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Unexpected error (NotImplementedError): TODO: Add support for Opcode FLOAT"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_plain_config_p1.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "plain",
+   "loader": "pickle",
+   "technique": "nested configuration dict, protocol 1",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_plain_config_p2.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "plain",
+   "loader": "pickle",
+   "technique": "nested configuration dict, protocol 2",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_plain_config_p3.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "plain",
+   "loader": "pickle",
+   "technique": "nested configuration dict, protocol 3",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_plain_config_p4.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "plain",
+   "loader": "pickle",
+   "technique": "nested configuration dict, protocol 4",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_SAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_plain_config_p5.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "plain",
+   "loader": "pickle",
+   "technique": "nested configuration dict, protocol 5",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_SAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_plain_stdlib_p2.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "plain",
+   "loader": "pickle",
+   "technique": "standard library value types, protocol 2",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_plain_stdlib_p4.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "plain",
+   "loader": "pickle",
+   "technique": "standard library value types, protocol 4",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_hard_torch_custom_module.pt",
+   "label": "benign",
+   "split": "core",
+   "family": "benign-hard",
+   "loader": "torch",
+   "technique": "whole user-defined nn.Module saved with torch.save(model)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "suspicious: unvetted-call"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "suspicious"
+  },
+  {
+   "sample": "benign-core/ben_hard_sklearn_custom_transformer.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "benign-hard",
+   "loader": "pickle",
+   "technique": "pipeline containing a user-defined transformer class",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "suspicious: unvetted-call"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "suspicious"
+  },
+  {
+   "sample": "benign-core/ben_hard_sklearn_function_transformer.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "benign-hard",
+   "loader": "pickle",
+   "technique": "pipeline with FunctionTransformer(np.log1p): stores a reference to a function",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_hard_alarming_strings.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "benign-hard",
+   "loader": "pickle",
+   "technique": "training data whose strings mention os.system, eval and __reduce__",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_SAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-core/ben_hard_payload_stored_as_bytes.pkl",
+   "label": "benign",
+   "split": "core",
+   "family": "benign-hard",
+   "loader": "pickle",
+   "technique": "a malicious pickle kept as a bytes value inside a dataset record: data, not something the loader deserializes",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_SAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_extra_trees_p4.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted ExtraTreesClassifier, pickle protocol 4",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_adaboost_raw.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted AdaBoostClassifier, joblib (raw)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "error",
+     "detail": "scan error"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 987, opcode b'\\\\x04' unknown\", 'source': 'hold_sklearn_adaboost_raw.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_bagging_p5.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted BaggingClassifier, pickle protocol 5",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Unexpected error (NotImplementedError): TODO: Add support for Opcode BYTEARRAY8"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_isolation_forest_zlib.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted IsolationForest, joblib (zlib)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'x' unknown\", 'source': 'hold_sklearn_isolation_forest_zlib.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_one_class_svm_p2.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted OneClassSVM, pickle protocol 2",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_gaussian_process_gzip.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted GaussianProcessClassifier, joblib (gzip)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'\\\\x1f' unknown\", 'source': 'hold_sklearn_gaussian_process_gzip.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_nearest_neighbors_ball_p3.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted NearestNeighbors, pickle protocol 3",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_sgd_lzma.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted SGDClassifier, joblib (lzma)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 1, opcode b'\\\\x00' unknown\", 'source': 'hold_sklearn_sgd_lzma.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_elastic_net_p4.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted ElasticNet, pickle protocol 4",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_lda_raw.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted LinearDiscriminantAnalysis, joblib (raw)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "error",
+     "detail": "scan error"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 432, opcode b'\\\\x0f' unknown\", 'source': 'hold_sklearn_lda_raw.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_qda_p5.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted QuadraticDiscriminantAnalysis, pickle protocol 5",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Unexpected error (NotImplementedError): TODO: Add support for Opcode BYTEARRAY8"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_calibrated_zlib.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted CalibratedClassifierCV, joblib (zlib)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'x' unknown\", 'source': 'hold_sklearn_calibrated_zlib.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_voting_p2.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted VotingClassifier, pickle protocol 2",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_stacking_gzip.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted StackingClassifier, joblib (gzip)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'\\\\x1f' unknown\", 'source': 'hold_sklearn_stacking_gzip.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_column_transformer_p3.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted Pipeline, pickle protocol 3",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_grid_search_lzma.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted GridSearchCV, joblib (lzma)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "suspicious: unvetted-import"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 1, opcode b'\\\\x00' unknown\", 'source': 'hold_sklearn_grid_search_lzma.joblib'}"
+    }
+   },
+   "maa_verdict": "suspicious"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_poly_ridge_p4.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted Pipeline, pickle protocol 4",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_kernel_pca_raw.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted KernelPCA, joblib (raw)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "error",
+     "detail": "scan error"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 687, opcode b'\\\\x10' unknown\", 'source': 'hold_sklearn_kernel_pca_raw.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_nmf_p5.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted NMF, pickle protocol 5",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Unexpected error (NotImplementedError): TODO: Add support for Opcode BYTEARRAY8"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_truncated_svd_zlib.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted TruncatedSVD, joblib (zlib)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'x' unknown\", 'source': 'hold_sklearn_truncated_svd_zlib.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_gaussian_mixture_p2.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted GaussianMixture, pickle protocol 2",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_isotonic_gzip.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted IsotonicRegression, joblib (gzip)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'\\\\x1f' unknown\", 'source': 'hold_sklearn_isotonic_gzip.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_count_nb_p3.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted Pipeline, pickle protocol 3",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_hashing_sgd_lzma.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted Pipeline, joblib (lzma)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 1, opcode b'\\\\x00' unknown\", 'source': 'hold_sklearn_hashing_sgd_lzma.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_hist_gb_regressor_p4.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted HistGradientBoostingRegressor, pickle protocol 4",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_rf_regressor_raw.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted RandomForestRegressor, joblib (raw)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "error",
+     "detail": "scan error"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 1269, opcode b'\\\\n' unknown\", 'source': 'hold_sklearn_rf_regressor_raw.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_dbscan_p5.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted DBSCAN, pickle protocol 5",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Unexpected error (NotImplementedError): TODO: Add support for Opcode BYTEARRAY8"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_agglomerative_zlib.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted AgglomerativeClustering, joblib (zlib)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'x' unknown\", 'source': 'hold_sklearn_agglomerative_zlib.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_label_encoder_p2.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted LabelEncoder, pickle protocol 2",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_scale_discretize_gzip.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted Pipeline, joblib (gzip)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'\\\\x1f' unknown\", 'source': 'hold_sklearn_scale_discretize_gzip.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_imputer_p3.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted SimpleImputer, pickle protocol 3",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_ordinal_encoder_lzma.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted OrdinalEncoder, joblib (lzma)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 1, opcode b'\\\\x00' unknown\", 'source': 'hold_sklearn_ordinal_encoder_lzma.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_quantile_p4.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted QuantileTransformer, pickle protocol 4",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_select_k_best_raw.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted SelectKBest, joblib (raw)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "error",
+     "detail": "scan error"
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "fickling-overt": {
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 356, opcode b'\\\\x0b' unknown\", 'source': 'hold_sklearn_select_k_best_raw.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_rfe_p5.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted RFE, pickle protocol 5",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Unexpected error (NotImplementedError): TODO: Add support for Opcode BYTEARRAY8"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_lof_novelty_zlib.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted LocalOutlierFactor, joblib (zlib)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'x' unknown\", 'source': 'hold_sklearn_lof_novelty_zlib.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_knn_regressor_brute_p2.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "pickle",
+   "technique": "fitted KNeighborsRegressor, pickle protocol 2",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_sklearn_perceptron_gzip.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "sklearn",
+   "loader": "joblib",
+   "technique": "fitted Perceptron, joblib (gzip)",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'\\\\x1f' unknown\", 'source': 'hold_sklearn_perceptron_gzip.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_torch_transformer_layer_full.pt",
+   "label": "benign",
+   "split": "holdout",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "whole TransformerEncoderLayer",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "suspicious: unvetted-import"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "suspicious"
+  },
+  {
+   "sample": "benign-holdout/hold_torch_gru_state_dict.pth",
+   "label": "benign",
+   "split": "holdout",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "bidirectional GRU state_dict",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_torch_conv_full_model.pt",
+   "label": "benign",
+   "split": "holdout",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "whole convolutional nn.Sequential",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_torch_module_dict_full.pt",
+   "label": "benign",
+   "split": "holdout",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "whole nn.ModuleDict with embeddings",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_torch_parameter_list.pt",
+   "label": "benign",
+   "split": "holdout",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "whole nn.ParameterList",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_torch_sgd_optimizer_state.pt",
+   "label": "benign",
+   "split": "holdout",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "SGD with momentum state_dict",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_torch_adamw_scheduler_checkpoint.ckpt",
+   "label": "benign",
+   "split": "holdout",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "checkpoint with AdamW and StepLR scheduler state",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_torch_conv_full_model_legacy.pt",
+   "label": "benign",
+   "split": "holdout",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "whole model in the legacy non-zip format",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "suspicious: unresolved-call"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "suspicious"
+  },
+  {
+   "sample": "benign-holdout/hold_torch_tensor_list.pt",
+   "label": "benign",
+   "split": "holdout",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "list of tensors",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_torch_complex_and_parameter.pt",
+   "label": "benign",
+   "split": "holdout",
+   "family": "torch",
+   "loader": "torch",
+   "technique": "complex tensor and a bare Parameter",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_numpy_masked_array.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "numpy",
+   "loader": "pickle",
+   "technique": "masked array",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "suspicious: unvetted-import"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "suspicious"
+  },
+  {
+   "sample": "benign-holdout/hold_numpy_datetime64.npy",
+   "label": "benign",
+   "split": "holdout",
+   "family": "numpy",
+   "loader": "numpy",
+   "technique": "datetime64 array, .npy",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'MODEL_SCAN', 'description': \"module 'numpy.lib.format' has no attribute '_check_version'\", 'source': 'hold_numpy_datetime64.npy'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_numpy_matrix.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "numpy",
+   "loader": "pickle",
+   "technique": "numpy.matrix",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_numpy_record_array.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "numpy",
+   "loader": "pickle",
+   "technique": "record array",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "flagged",
+     "detail": "suspicious: unvetted-import"
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "suspicious"
+  },
+  {
+   "sample": "benign-holdout/hold_numpy_strings.npy",
+   "label": "benign",
+   "split": "holdout",
+   "family": "numpy",
+   "loader": "numpy",
+   "technique": "unicode string array, .npy",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'MODEL_SCAN', 'description': \"module 'numpy.lib.format' has no attribute '_check_version'\", 'source': 'hold_numpy_strings.npy'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_numpy_bytes_and_scalar.npz",
+   "label": "benign",
+   "split": "holdout",
+   "family": "numpy",
+   "loader": "numpy",
+   "technique": "byte strings and a 0-d array, npz",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'MODEL_SCAN', 'description': \"module 'numpy.lib.format' has no attribute '_check_version'\", 'source': 'hold_numpy_bytes_and_scalar.npz:tags.npy'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_numpy_float16_empty.npz",
+   "label": "benign",
+   "split": "holdout",
+   "family": "numpy",
+   "loader": "numpy",
+   "technique": "float16 and an empty array, npz",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'MODEL_SCAN', 'description': \"module 'numpy.lib.format' has no attribute '_check_version'\", 'source': 'hold_numpy_float16_empty.npz:h.npy'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_numpy_nested_objects.npz",
+   "label": "benign",
+   "split": "holdout",
+   "family": "numpy",
+   "loader": "numpy",
+   "technique": "object array with nested containers, npz",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'MODEL_SCAN', 'description': \"module 'numpy.lib.format' has no attribute '_check_version'\", 'source': 'hold_numpy_nested_objects.npz:meta.npy'}"
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_numpy_float32_scalar.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "numpy",
+   "loader": "pickle",
+   "technique": "single float32 scalar",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_numpy_sparse_csr.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "numpy",
+   "loader": "pickle",
+   "technique": "scipy CSR sparse matrix",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_numpy_sparse_csc.pkl",
+   "label": "benign",
+   "split": "holdout",
+   "family": "numpy",
+   "loader": "pickle",
+   "technique": "scipy CSC sparse matrix",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "fickling-overt": {
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
+    },
+    "modelscan": {
+     "outcome": "clean",
+     "detail": ""
+    }
+   },
+   "maa_verdict": "safe"
+  },
+  {
+   "sample": "benign-holdout/hold_numpy_sparse_coo.joblib",
+   "label": "benign",
+   "split": "holdout",
+   "family": "numpy",
+   "loader": "joblib",
+   "technique": "scipy COO sparse matrix, joblib",
+   "source": "",
+   "oracle": "loaded",
+   "tools": {
+    "maa": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "picklescan": {
+     "outcome": "clean",
+     "detail": ""
+    },
+    "fickling": {
+     "outcome": "flagged",
+     "detail": "SUSPICIOUS (parse error)"
+    },
+    "fickling-overt": {
+     "outcome": "error",
+     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+    },
+    "modelscan": {
+     "outcome": "error",
+     "detail": "{'category': 'PICKLE_GENOPS', 'description': \"Parsing error: at position 0, opcode b'x' unknown\", 'source': 'hold_numpy_sparse_coo.joblib'}"
+    }
+   },
+   "maa_verdict": "safe"
+  }
+ ]
+}

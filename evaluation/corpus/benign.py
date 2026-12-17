@@ -90,7 +90,10 @@ def npz_bytes(compressed: bool = False, **arrays: Any) -> bytes:
 
 
 def data() -> tuple[Any, Any]:
-    return make_classification(n_samples=300, n_features=12, n_informative=6, random_state=0)
+    made: tuple[Any, Any] = make_classification(
+        n_samples=300, n_features=12, n_informative=6, random_state=0
+    )
+    return made
 
 
 def sklearn_pair(index: int, name: str, model: Any, split: str = "core") -> list[Sample]:
@@ -159,7 +162,7 @@ def _sklearn() -> list[Sample]:
 def _numpy() -> list[Sample]:
     rng = np.random.default_rng(0)
     floats = rng.normal(size=(64, 12)).astype(np.float32)
-    structured = np.zeros(8, dtype=[("id", "<i4"), ("score", "<f8"), ("tag", "U6")])
+    structured: Any = np.zeros(8, dtype=[("id", "<i4"), ("score", "<f8"), ("tag", "U6")])
     objects = np.array(
         [{"label": "cat", "box": [1, 2, 3, 4]}, "free text", None, 3.5], dtype=object
     )

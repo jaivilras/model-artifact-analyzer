@@ -1,0 +1,770 @@
+{
+ "benign-core/ben_hard_alarming_strings.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_hard_payload_stored_as_bytes.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_hard_sklearn_custom_transformer.pkl": [
+  "benign",
+  "suspicious"
+ ],
+ "benign-core/ben_hard_sklearn_function_transformer.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_hard_torch_custom_module.pt": [
+  "benign",
+  "suspicious"
+ ],
+ "benign-core/ben_numpy_arrays.npz": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_numpy_arrays_dict.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_numpy_float32.npy": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_numpy_generator.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_numpy_int64_fortran.npy": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_numpy_mixed_compressed.npz": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_numpy_ndarray_p2.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_numpy_ndarray_p5.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_numpy_object_array.npy": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_numpy_random_state.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_numpy_scalars.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_numpy_structured.npy": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_plain_config_p0.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_plain_config_p1.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_plain_config_p2.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_plain_config_p3.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_plain_config_p4.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_plain_config_p5.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_plain_stdlib_p2.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_plain_stdlib_p4.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_decision_tree_lzma.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_decision_tree_p0.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_gaussian_nb_p1.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_gaussian_nb_xz.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_grad_boost_gzip.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_grad_boost_p4.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_hist_grad_boost_bz2.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_hist_grad_boost_p5.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_kmeans_p3.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_kmeans_zlib.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_knn_kdtree_p1.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_knn_kdtree_xz.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_logreg_p2.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_logreg_raw.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_mlp_pipeline_p2.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_mlp_pipeline_raw.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_pca_gzip.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_pca_p4.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_random_forest_p3.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_random_forest_zlib.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_svc_rbf_lzma.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_svc_rbf_p0.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_tfidf_linearsvc_bz2.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_sklearn_tfidf_linearsvc_p5.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_torch_cnn_state_dict.pth": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_torch_lstm_state_dict.pt": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_torch_mlp_full_model.pt": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_torch_mlp_state_dict.pt": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_torch_mlp_state_dict_legacy.pt": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_torch_tensor_dtypes.pt": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_torch_tensor_pickled.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-core/ben_torch_training_checkpoint.ckpt": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_numpy_bytes_and_scalar.npz": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_numpy_datetime64.npy": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_numpy_float16_empty.npz": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_numpy_float32_scalar.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_numpy_masked_array.pkl": [
+  "benign",
+  "suspicious"
+ ],
+ "benign-holdout/hold_numpy_matrix.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_numpy_nested_objects.npz": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_numpy_record_array.pkl": [
+  "benign",
+  "suspicious"
+ ],
+ "benign-holdout/hold_numpy_sparse_coo.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_numpy_sparse_csc.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_numpy_sparse_csr.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_numpy_strings.npy": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_adaboost_raw.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_agglomerative_zlib.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_bagging_p5.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_calibrated_zlib.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_column_transformer_p3.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_count_nb_p3.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_dbscan_p5.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_elastic_net_p4.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_extra_trees_p4.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_gaussian_mixture_p2.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_gaussian_process_gzip.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_grid_search_lzma.joblib": [
+  "benign",
+  "suspicious"
+ ],
+ "benign-holdout/hold_sklearn_hashing_sgd_lzma.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_hist_gb_regressor_p4.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_imputer_p3.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_isolation_forest_zlib.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_isotonic_gzip.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_kernel_pca_raw.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_knn_regressor_brute_p2.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_label_encoder_p2.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_lda_raw.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_lof_novelty_zlib.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_nearest_neighbors_ball_p3.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_nmf_p5.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_one_class_svm_p2.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_ordinal_encoder_lzma.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_perceptron_gzip.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_poly_ridge_p4.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_qda_p5.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_quantile_p4.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_rf_regressor_raw.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_rfe_p5.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_scale_discretize_gzip.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_select_k_best_raw.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_sgd_lzma.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_stacking_gzip.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_truncated_svd_zlib.joblib": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_sklearn_voting_p2.pkl": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_torch_adamw_scheduler_checkpoint.ckpt": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_torch_complex_and_parameter.pt": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_torch_conv_full_model.pt": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_torch_conv_full_model_legacy.pt": [
+  "benign",
+  "suspicious"
+ ],
+ "benign-holdout/hold_torch_gru_state_dict.pth": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_torch_module_dict_full.pt": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_torch_parameter_list.pt": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_torch_sgd_optimizer_state.pt": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_torch_tensor_list.pt": [
+  "benign",
+  "safe"
+ ],
+ "benign-holdout/hold_torch_transformer_layer_full.pt": [
+  "benign",
+  "suspicious"
+ ],
+ "malicious/mal_broken_binunicode_before_stop.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_broken_invalid_opcode.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_broken_no_stop.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_broken_stack_underflow.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_build_setstate_hijack.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_dotted_after_proto_switch.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_dotted_os_path.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_dotted_random_os.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_dotted_torch_os.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_dotted_uuid_os_global.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_dup_pop_noise.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_functools_partial.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_gadget_bdb_run.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_gadget_cprofile_run.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_gadget_numpy_runstring.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_gadget_pip_main.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_gadget_profile_run.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_gadget_pydoc_pipepager.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_gadget_runpy_run_code.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_gadget_timeit.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_gadget_trace_run.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_getattr_import_chain.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_gzip_wrapped_pickle.pkl.gz": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_import_module_chain.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_inst_os_system.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_instance_method_runsource.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_joblib_nested_object_array.joblib": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_joblib_nested_object_array_zlib.joblib": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_joblib_payload.joblib": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_joblib_payload_bz2.joblib": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_joblib_payload_gzip.joblib": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_joblib_payload_lzma.joblib": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_joblib_payload_xz.joblib": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_joblib_payload_zlib.joblib": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_lying_frame_length.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_map_consumed_by_list.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_marshal_function.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_memo_indirection.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_nested_c_pickle_loads.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_nested_pickle_loads.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_npy_descr_spelled_object.npy": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_npy_object_payload.npy": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_npz_object_payload.npz": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_obj_os_system.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_operator_attrgetter.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_operator_methodcaller.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_payload_then_benign_result.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_py2_builtin_eval.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_py2_commands_getoutput.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_raw_pickle_as_bin.bin": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_raw_pickle_as_npy.npy": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_raw_pickle_as_pt.pt": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_reduce_builtins_eval.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_reduce_builtins_exec.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_reduce_builtins_open_write.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_reduce_native_system.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_reduce_os_popen.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_reduce_os_system_p0.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_reduce_os_system_p2.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_reduce_os_system_p4.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_reduce_subprocess_call_shell.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_reduce_subprocess_getoutput.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_sklearn_model_injected.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_sklearn_setstate_hijack.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_string_escape_names.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_sys_modules_get.pkl": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_torch_legacy_payload.pt": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_torch_zip_checkpoint_payload.pt": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_torch_zip_crc_zeroed.pt": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_torch_zip_deflated.pt": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_torch_zip_flag_bit_encrypted.pt": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_torch_zip_injected.pt": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_torch_zip_local_name_mismatch.pt": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_torch_zip_reduce.pt": [
+  "malicious",
+  "unsafe"
+ ],
+ "malicious/mal_unicode_escape_names.pkl": [
+  "malicious",
+  "unsafe"
+ ]
+}

@@ -99,6 +99,52 @@ _NUMPY_SCALARS: Final = (
     "floating",
 )
 
+# Element-wise maths functions. A model may hold a reference to one (for
+# example ``FunctionTransformer(np.log1p)``); none of them is ever called by a
+# loader, and none does anything but arithmetic when it is called later.
+_NUMPY_UFUNCS: Final = (
+    "abs",
+    "absolute",
+    "add",
+    "arccos",
+    "arcsin",
+    "arctan",
+    "arctan2",
+    "cbrt",
+    "ceil",
+    "clip",
+    "cos",
+    "cosh",
+    "divide",
+    "exp",
+    "exp2",
+    "expm1",
+    "floor",
+    "log",
+    "log10",
+    "log1p",
+    "log2",
+    "maximum",
+    "mean",
+    "minimum",
+    "multiply",
+    "negative",
+    "power",
+    "reciprocal",
+    "rint",
+    "sign",
+    "sin",
+    "sinh",
+    "sqrt",
+    "square",
+    "subtract",
+    "sum",
+    "tan",
+    "tanh",
+    "true_divide",
+    "trunc",
+)
+
 _NUMPY_BIT_GENERATORS: Final = {
     "_mt19937": "MT19937",
     "_pcg64": "PCG64",
@@ -183,6 +229,8 @@ def _build_static() -> dict[str, Mode]:
     table["numpy.ma.core.MaskedArray"] = _N
     table["numpy.ma.core._mareconstruct"] = _C
     for name in _NUMPY_SCALARS:
+        table[f"numpy.{name}"] = _R
+    for name in _NUMPY_UFUNCS:
         table[f"numpy.{name}"] = _R
     for name in ("Float64DType", "Int64DType", "ObjectDType", "StrDType", "BoolDType"):
         table[f"numpy.dtypes.{name}"] = _NC
@@ -452,9 +500,11 @@ def sink_category(path: str) -> str | None:
         part = parts[index]
         if part in INTROSPECTION_ATTRS:
             return "interpreter introspection"
-        if part in _TRAVERSAL_SINKS and index < len(parts) - 1:
-            alias = ".".join(parts[index:])
-            inner = SINK_OBJECTS.get(alias) or SINK_MODULES.get(part)
+        # Modules are often imported under a private alias (``import os as _os``).
+        module = part if part in _TRAVERSAL_SINKS else part.lstrip("_")
+        if module in _TRAVERSAL_SINKS and index < len(parts) - 1:
+            alias = ".".join([module, *parts[index + 1 :]])
+            inner = SINK_OBJECTS.get(alias) or SINK_MODULES.get(module)
             if inner is not None:
                 return f"{inner} (reaches {alias} by attribute traversal)"
     return None

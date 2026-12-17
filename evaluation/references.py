@@ -20,6 +20,7 @@ import logging
 from collections.abc import Callable
 from importlib import metadata
 from pathlib import Path
+from typing import Any
 
 Outcome = tuple[str, str]
 
@@ -57,6 +58,37 @@ def run_picklescan(path: Path) -> Outcome:
     return "clean", ""
 
 
+def _fickling_scan(path: Path) -> tuple[Any, list[str]] | None:
+    """Scan with the entry point fickling documents for each kind of file.
+
+    PyTorch archives go through ``PyTorchModelWrapper`` (which reads data.pkl
+    with torch's own archive reader), other ZIP archives through
+    ``scan_zip_archive`` and everything else through ``scan_file``. All three
+    are static. Returns None when fickling finds nothing it can scan.
+    """
+    import fickling
+    from fickling.analysis import check_safety
+
+    with path.open("rb") as handle:
+        is_zip = handle.read(4) == b"PK\x03\x04"
+    if is_zip:
+        try:
+            from fickling.pytorch import PyTorchModelWrapper
+
+            pickled = PyTorchModelWrapper(path).pickled
+        except Exception:
+            pickled = None
+        if pickled is not None:
+            return check_safety(pickled).severity, []
+        members = fickling.scan_zip_archive(str(path), graceful=True)
+        if not members:
+            return None
+        worst = max((m.severity for m in members.values()), key=lambda sev: sev.value)
+        return worst, [e for m in members.values() for e in m.errors]
+    result = fickling.scan_file(str(path), graceful=True)
+    return result.severity, list(result.errors)
+
+
 @_quiet
 def run_fickling(path: Path) -> Outcome:
     """fickling with its own default: anything above LIKELY_SAFE is unsafe.
@@ -64,14 +96,17 @@ def run_fickling(path: Path) -> Outcome:
     This is the threshold of ``fickling --check-safety`` and ``fickling.load``.
     A file fickling cannot parse is rated SUSPICIOUS by fickling itself.
     """
-    import fickling
+    from fickling.analysis import Severity
 
-    result = fickling.scan_file(str(path), graceful=True)
-    note = " (parse error)" if result.errors else ""
-    if not result.is_safe:
-        return "flagged", result.severity.name + note
-    if result.errors:
-        return "error", str(result.errors[0])[:160]
+    scanned = _fickling_scan(path)
+    if scanned is None:
+        return "skipped", "no member fickling scans"
+    severity, errors = scanned
+    note = " (parse error)" if errors else ""
+    if severity > Severity.LIKELY_SAFE:
+        return "flagged", severity.name + note
+    if errors:
+        return "error", str(errors[0])[:160]
     return "clean", ""
 
 
@@ -82,15 +117,17 @@ def run_fickling_overt(path: Path) -> Outcome:
     Not a fickling mode: a sensitivity analysis on the same scan, shown because
     the default threshold flags almost every real model.
     """
-    import fickling
     from fickling.analysis import Severity
 
-    result = fickling.scan_file(str(path), graceful=True)
-    if result.severity >= Severity.LIKELY_OVERTLY_MALICIOUS:
-        return "flagged", result.severity.name
-    if result.errors:
-        return "error", str(result.errors[0])[:160]
-    return "clean", result.severity.name
+    scanned = _fickling_scan(path)
+    if scanned is None:
+        return "skipped", "no member fickling scans"
+    severity, errors = scanned
+    if severity >= Severity.LIKELY_OVERTLY_MALICIOUS:
+        return "flagged", severity.name
+    if errors:
+        return "error", str(errors[0])[:160]
+    return "clean", severity.name
 
 
 @_quiet
@@ -123,3 +160,33 @@ def installed_version(distribution: str) -> str | None:
         return metadata.version(distribution)
     except metadata.PackageNotFoundError:
         return None
+
+
+def main(argv: list[str] | None = None) -> int:
+    """Run one reference tool over a corpus directory and print its outcomes as JSON.
+
+    Lets a single tool be re-measured in a different environment:
+
+        python -m evaluation.references modelscan evaluation/_corpus
+    """
+    import json
+    import sys
+
+    args = sys.argv[1:] if argv is None else argv
+    tool, root = args[0], Path(args[1])
+    distribution, runner = TOOLS[tool]
+    outcomes = {
+        path.relative_to(root).as_posix(): list(runner(path))
+        for path in sorted(root.rglob("*"))
+        if path.is_file() and path.name != "manifest.json"
+    }
+    json.dump(
+        {"tool": tool, "version": installed_version(distribution), "outcomes": outcomes},
+        sys.stdout,
+        indent=1,
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

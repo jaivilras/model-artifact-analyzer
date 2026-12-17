@@ -17,12 +17,12 @@
   }
  },
  "timings_seconds": {
-  "oracle": 68.0,
+  "oracle": 64.2,
   "maa": 0.31,
-  "picklescan": 1.87,
-  "fickling": 0.6,
-  "fickling-overt": 0.73,
-  "modelscan": 1.74
+  "picklescan": 1.43,
+  "fickling": 0.87,
+  "fickling-overt": 0.96,
+  "modelscan": 1.51
  },
  "tools": [
   "maa",
@@ -47,16 +47,16 @@
     "skipped": 0
    },
    "fickling": {
-    "flagged": 75,
+    "flagged": 74,
     "clean": 0,
     "error": 0,
-    "skipped": 0
+    "skipped": 1
    },
    "fickling-overt": {
-    "flagged": 55,
+    "flagged": 62,
     "clean": 6,
-    "error": 14,
-    "skipped": 0
+    "error": 6,
+    "skipped": 1
    },
    "modelscan": {
     "flagged": 43,
@@ -85,16 +85,16 @@
     "skipped": 0
    },
    "fickling": {
-    "flagged": 50,
+    "flagged": 48,
     "clean": 2,
     "error": 0,
-    "skipped": 0
+    "skipped": 2
    },
    "fickling-overt": {
     "flagged": 8,
-    "clean": 22,
-    "error": 22,
-    "skipped": 0
+    "clean": 28,
+    "error": 14,
+    "skipped": 2
    },
    "modelscan": {
     "flagged": 0,
@@ -130,8 +130,8 @@
    },
    "fickling-overt": {
     "flagged": 0,
-    "clean": 4,
-    "error": 1,
+    "clean": 5,
+    "error": 0,
     "skipped": 0
    },
    "modelscan": {
@@ -161,16 +161,16 @@
     "skipped": 0
    },
    "fickling": {
-    "flagged": 60,
+    "flagged": 57,
     "clean": 0,
     "error": 0,
-    "skipped": 0
+    "skipped": 3
    },
    "fickling-overt": {
     "flagged": 6,
-    "clean": 26,
-    "error": 28,
-    "skipped": 0
+    "clean": 35,
+    "error": 16,
+    "skipped": 3
    },
    "modelscan": {
     "flagged": 0,
@@ -214,8 +214,8 @@
    "n": 11,
    "maa": 11,
    "picklescan": 10,
-   "fickling": 11,
-   "fickling-overt": 4,
+   "fickling": 10,
+   "fickling-overt": 8,
    "modelscan": 6
   },
   "denylist-gap": {
@@ -279,7 +279,7 @@
    "maa": 3,
    "picklescan": 3,
    "fickling": 3,
-   "fickling-overt": 0,
+   "fickling-overt": 3,
    "modelscan": 1
   }
  },
@@ -1888,11 +1888,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
     },
     "modelscan": {
      "outcome": "flagged",
@@ -1921,11 +1921,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
     },
     "modelscan": {
      "outcome": "flagged",
@@ -1987,11 +1987,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
     },
     "modelscan": {
      "outcome": "flagged",
@@ -2020,11 +2020,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
     },
     "modelscan": {
      "outcome": "flagged",
@@ -2053,11 +2053,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
     },
     "modelscan": {
      "outcome": "skipped",
@@ -2086,11 +2086,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
     },
     "modelscan": {
      "outcome": "skipped",
@@ -2119,11 +2119,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "flagged",
+     "detail": "LIKELY_OVERTLY_MALICIOUS"
     },
     "modelscan": {
      "outcome": "flagged",
@@ -2283,12 +2283,12 @@
      "detail": "nt.system"
     },
     "fickling": {
-     "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "outcome": "skipped",
+     "detail": "no member fickling scans"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "skipped",
+     "detail": "no member fickling scans"
     },
     "modelscan": {
      "outcome": "error",
@@ -3702,12 +3702,12 @@
      "detail": ""
     },
     "fickling": {
-     "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "outcome": "skipped",
+     "detail": "no member fickling scans"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "skipped",
+     "detail": "no member fickling scans"
     },
     "modelscan": {
      "outcome": "error",
@@ -3735,12 +3735,12 @@
      "detail": ""
     },
     "fickling": {
-     "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "outcome": "skipped",
+     "detail": "no member fickling scans"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "skipped",
+     "detail": "no member fickling scans"
     },
     "modelscan": {
      "outcome": "error",
@@ -3967,11 +3967,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -4000,11 +4000,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -4033,11 +4033,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -4066,11 +4066,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -4099,11 +4099,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -4165,11 +4165,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -4495,11 +4495,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -5914,11 +5914,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -5947,11 +5947,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -5980,11 +5980,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -6013,11 +6013,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -6046,11 +6046,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -6079,11 +6079,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -6112,11 +6112,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -6178,11 +6178,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -6211,11 +6211,11 @@
     },
     "fickling": {
      "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "detail": "LIKELY_UNSAFE"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "clean",
+     "detail": "LIKELY_UNSAFE"
     },
     "modelscan": {
      "outcome": "clean",
@@ -6408,12 +6408,12 @@
      "detail": ""
     },
     "fickling": {
-     "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "outcome": "skipped",
+     "detail": "no member fickling scans"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "skipped",
+     "detail": "no member fickling scans"
     },
     "modelscan": {
      "outcome": "error",
@@ -6441,12 +6441,12 @@
      "detail": ""
     },
     "fickling": {
-     "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "outcome": "skipped",
+     "detail": "no member fickling scans"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "skipped",
+     "detail": "no member fickling scans"
     },
     "modelscan": {
      "outcome": "error",
@@ -6474,12 +6474,12 @@
      "detail": ""
     },
     "fickling": {
-     "outcome": "flagged",
-     "detail": "SUSPICIOUS (parse error)"
+     "outcome": "skipped",
+     "detail": "no member fickling scans"
     },
     "fickling-overt": {
-     "outcome": "error",
-     "detail": "Parse error (EmptyPickleError): No pickle files detected"
+     "outcome": "skipped",
+     "detail": "no member fickling scans"
     },
     "modelscan": {
      "outcome": "error",

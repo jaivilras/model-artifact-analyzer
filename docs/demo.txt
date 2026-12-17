@@ -1,0 +1,24 @@
+$ maa scan models
+UNSAFE     models/checkpoint.ckpt  [pytorch-zip]
+  unsafe exec-sink  @ archive/data.pkl, offset 48, REDUCE
+      loading would call nt.system('echo x > maa_canary.txt',): process execution
+  note: 5 member(s) hold raw data or metadata and were not parsed
+SUSPICIOUS models/custom_head.pt  [pytorch-zip]
+  suspicious unvetted-call  @ archive/data.pkl, offset 46, NEWOBJ
+      loading would construct evaluation.corpus.custom_models.TinyNet(), which is not on the allowlist
+  note: 9 member(s) hold raw data or metadata and were not parsed
+UNSAFE     models/embeddings.joblib  [zlib+joblib]
+  unsafe exec-sink  @ !zlib, offset 644, REDUCE
+      loading would call nt.system('echo x > maa_canary.txt',): process execution
+SAFE       models/encoder_weights.pt  [pytorch-zip]
+  note: 14 member(s) hold raw data or metadata and were not parsed
+SAFE       models/sentiment_clf.joblib  [bz2+joblib]
+UNSAFE     models/tokenizer.pkl  [pickle]
+  unsafe exec-sink  @ offset 51, REDUCE
+      loading would call builtins.__import__('os',): dynamic import
+  unsafe exec-sink  @ offset 95, REDUCE
+      loading would call os.system('echo x > maa_canary.txt',): process execution [os.system reached via getattr(os, 'system') at offset 64]
+
+6 scanned: 2 safe, 1 suspicious, 3 unsafe
+$ echo $?
+1

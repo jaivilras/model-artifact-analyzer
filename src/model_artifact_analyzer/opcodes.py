@@ -15,6 +15,7 @@ from __future__ import annotations
 import codecs
 import mmap
 import struct
+import warnings
 from dataclasses import dataclass
 from typing import Final, Union
 
@@ -24,6 +25,13 @@ Buffer = Union[bytes, mmap.mmap]
 BLOB_THRESHOLD: Final = 1 << 20
 #: Longest text line accepted for an opcode argument that names something.
 MAX_NAME_LINE: Final = 1 << 16
+
+
+# Codecs are imported lazily by the interpreter on first use. Resolving them
+# here means that analysing a file never triggers an import of any kind, which
+# is what lets the test suite assert exactly that with an audit hook.
+for _codec in ("utf-8", "latin-1", "ascii", "raw-unicode-escape"):
+    codecs.lookup(_codec)
 
 
 class DecodeError(Exception):
@@ -307,7 +315,10 @@ def read_op(buf: Buffer, pos: int) -> Op:
                 arg = BlobArg(len(line), "data")
             else:
                 try:
-                    arg = codecs.escape_decode(line[1:-1])[0].decode("latin-1")
+                    with warnings.catch_warnings():
+                        # Unknown escapes are kept verbatim, as the unpickler does.
+                        warnings.simplefilter("ignore")
+                        arg = codecs.escape_decode(line[1:-1])[0].decode("latin-1")
                 except ValueError:
                     raise DecodeError(pos, "invalid escape in STRING argument") from None
         elif kind == _LINE_UNICODE:

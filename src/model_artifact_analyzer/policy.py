@@ -536,5 +536,7 @@ class Policy:
         if found is not None:
             return found
         if any(path.startswith(prefix) for prefix in self._extra_prefixes):
-            return _NC
+            # A trusted prefix must not become a bridge to a sink, as in
+            # ``trusted_pkg.utils.os.system``.
+            return Mode.NONE if sink_category(path) is not None else _NC
         return Mode.NONE

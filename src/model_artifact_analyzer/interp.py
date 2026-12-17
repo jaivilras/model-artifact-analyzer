@@ -256,8 +256,10 @@ class Interpreter:
                 and isinstance(gmodule.value, str)
             ):
                 self._push(self._global(gmodule.value, gname.value, op))
-            elif isinstance(gname, (Const, Seq, Map, Blob)) or isinstance(
-                gmodule, (Const, Seq, Map, Blob)
+            elif any(
+                isinstance(part, (Seq, Map))
+                or (isinstance(part, Const) and not isinstance(part.value, str))
+                for part in (gname, gmodule)
             ):
                 raise _Malformed("STACK_GLOBAL requires str")
             else:

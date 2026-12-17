@@ -293,9 +293,12 @@ no new module.
 
 [.github/workflows/ci.yml](.github/workflows/ci.yml) runs lint, formatting, `mypy` in
 strict mode, the tests on Linux (Python 3.10 to 3.13) and Windows (3.12), and the full
-evaluation with `--check`. **This repository has not been pushed, so that workflow has
-never run on GitHub and no claim is made that it is green there.** What was verified
-locally, on 2026-12-17, with the commands of each job:
+evaluation with `--check`. It runs on GitHub Actions on every push to `main` and on pull
+requests; the badge shows the status of the latest run:
+
+[![CI](https://github.com/jaivilras/model-artifact-analyzer/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/jaivilras/model-artifact-analyzer/actions/workflows/ci.yml)
+
+What was also verified locally, on 2026-12-17, with the commands of each job:
 
 | Job | Windows, Python 3.12.10 | Linux containers (`python:3.x-slim`) |
 |---|---|---|

@@ -1,0 +1,78 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "model-artifact-analyzer"
+version = "0.1.0"
+description = "Static analyzer that decides whether loading an ML model artifact would execute code, without loading it."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Jaime Villar Rasero" }]
+requires-python = ">=3.10"
+keywords = ["security", "pickle", "machine-learning", "supply-chain", "static-analysis"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "hypothesis>=6.100",
+    "ruff>=0.6",
+    "mypy>=1.11",
+]
+
+[project.scripts]
+maa = "model_artifact_analyzer.cli:main"
+
+[project.urls]
+Repository = "https://github.com/jaivilras/model-artifact-analyzer"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/model_artifact_analyzer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "."]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "C4", "PIE", "RUF"]
+ignore = ["E501", "UP007", "SIM102", "SIM108"]
+
+[tool.mypy]
+strict = true
+python_version = "3.10"
+files = ["src", "evaluation", "tools", "tests"]
+mypy_path = ["src", "."]
+explicit_package_bases = true
+warn_unused_ignores = true
+
+# The heavy libraries are only used to generate the evaluation corpus. They are
+# treated as untyped so that type checking does not depend on which of them is
+# installed or on the platform.
+[[tool.mypy.overrides]]
+module = [
+    "torch", "torch.*", "numpy", "numpy.*", "scipy", "scipy.*",
+    "sklearn", "sklearn.*", "joblib", "joblib.*",
+    "picklescan", "picklescan.*", "fickling", "fickling.*", "modelscan", "modelscan.*",
+    "PIL", "PIL.*",
+]
+follow_imports = "skip"
+ignore_missing_imports = true

@@ -17,12 +17,12 @@
   }
  },
  "timings_seconds": {
-  "oracle": 64.2,
-  "maa": 0.31,
-  "picklescan": 1.43,
-  "fickling": 0.87,
-  "fickling-overt": 0.96,
-  "modelscan": 1.51
+  "oracle": 71.8,
+  "maa": 0.46,
+  "picklescan": 1.64,
+  "fickling": 0.89,
+  "fickling-overt": 1.08,
+  "modelscan": 1.77
  },
  "tools": [
   "maa",

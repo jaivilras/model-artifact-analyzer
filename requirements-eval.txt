@@ -1,0 +1,14 @@
+# Everything the evaluation needs on top of ".[dev]": the libraries that
+# generate the corpus and the scanners the analyzer is compared with.
+# Exact pins: the published numbers were measured with these versions.
+#
+#   pip install -r requirements-eval.txt
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+joblib==1.6.0
+torch==2.16.0
+picklescan==1.0.5
+fickling==0.1.13
+modelscan==0.8.8

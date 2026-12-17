@@ -262,3 +262,23 @@ def test_payload_placed_after_a_joblib_array_is_reached() -> None:
     hostile = data[:-1] + a.POP + PAYLOAD_CALL + a.STOP
     report = analyze(hostile)
     assert report.verdict is Verdict.UNSAFE and SHELL in (report.findings[0].args or "")
+
+
+# ------------------------------------------------------ nested artifacts
+
+
+def test_bytes_handed_to_torch_load_from_bytes_are_analysed_as_an_artifact() -> None:
+    helper = a.glob("torch.storage", "_load_from_bytes")
+    clean = a.proto(2) + a.call(helper, a.binbytes(_torch_zip(BENIGN))) + a.STOP
+    hostile = a.proto(2) + a.call(helper, a.binbytes(_torch_zip(PAYLOAD))) + a.STOP
+    assert analyze(clean).verdict is Verdict.SAFE
+    report = analyze(hostile)
+    assert report.verdict is Verdict.UNSAFE
+    assert report.findings[0].location.endswith(":archive/data.pkl")
+
+
+def test_load_from_bytes_with_unrecoverable_bytes_fails_closed() -> None:
+    helper = a.glob("torch.storage", "_load_from_bytes")
+    computed = a.call(a.glob("builtins", "bytes"), a.binint(4))
+    report = analyze(a.proto(2) + a.call(helper, computed) + a.STOP)
+    assert (report.verdict, rules(report)) == (Verdict.SUSPICIOUS, {"unresolved-nested"})

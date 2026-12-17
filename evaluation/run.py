@@ -255,18 +255,35 @@ def render_markdown(result: dict[str, Any]) -> str:
         if flagged:
             lines.append("")
 
+    def outcome_cells(row: dict[str, Any]) -> str:
+        return " | ".join(
+            row["maa_verdict"] if tool == "maa" else row["tools"][tool]["outcome"] for tool in tools
+        )
+
     lines += [
-        "## Every sample",
+        "## Every malicious sample",
         "",
-        "| Sample | Label | " + " | ".join(tools) + " |",
+        "Source keys are resolved in [docs/EVASIONS.md](../../docs/EVASIONS.md).",
+        "",
+        "| Sample | Technique | Source | " + " | ".join(tools) + " |",
+        "|---|---|---|" + "---|" * len(tools),
+    ]
+    for row in result["samples"]:
+        if row["label"] == "malicious":
+            name = row["sample"].split("/", 1)[1]
+            lines.append(
+                f"| `{name}` | {row['technique']} | {row['source']} | {outcome_cells(row)} |"
+            )
+    lines += [
+        "",
+        "## Every benign sample",
+        "",
+        "| Sample | Content | " + " | ".join(tools) + " |",
         "|---|---|" + "---|" * len(tools),
     ]
     for row in result["samples"]:
-        cells = []
-        for tool in tools:
-            outcome = row["tools"][tool]["outcome"]
-            cells.append(row["maa_verdict"] if tool == "maa" else outcome)
-        lines.append(f"| `{row['sample']}` | {row['label']} | " + " | ".join(cells) + " |")
+        if row["label"] == "benign":
+            lines.append(f"| `{row['sample']}` | {row['technique']} | {outcome_cells(row)} |")
     return "\n".join(lines) + "\n"
 
 

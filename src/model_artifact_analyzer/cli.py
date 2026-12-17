@@ -156,7 +156,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         return EXIT_IO
     analyzer = Analyzer(policy, Limits(max_ops=args.max_ops))
     color = (
-        not args.no_color and not args.json and sys.stdout.isatty() and "NO_COLOR" not in os.environ
+        not args.no_color
+        and not args.json
+        and "NO_COLOR" not in os.environ
+        and (sys.stdout.isatty() or bool(os.environ.get("FORCE_COLOR")))
     )
 
     reports: list[Report] = []
